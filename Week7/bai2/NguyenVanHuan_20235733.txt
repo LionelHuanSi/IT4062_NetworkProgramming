@@ -1,0 +1,6 @@
+Ho va ten: Nguyen Van Huan
+MSSV: 20235733
+Lop: IT4062 - Lap trinh mang
+Bai tap tuan 7 - Bai 2: Ung dung dang nhap, dang xuat nguoi dung qua TCP socket su dung select() (I/O Multiplexing).
+Co che: Quan ly phien client, kiem tra tai khoan, tu dong khoa tai khoan khi sai qua 3 lan.
+Dai hoc Bach khoa Ha Noi - 2026.
